@@ -432,7 +432,6 @@ async (conn, mek, m, { from, args, q, reply, react }) => {
 
 cmd({
     pattern: "hasi",
-    alias: ["jawad"],
     desc: "Chat with Hasi AI - Friendly and helpful",
     category: "ai",
     react: "😊",
